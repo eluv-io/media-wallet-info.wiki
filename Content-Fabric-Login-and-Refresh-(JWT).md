@@ -1,11 +1,11 @@
-`Eluvio content fabric login and refresh`
-`see our docs at: https://host-76-74-28-227.contentfabric.io/as/docs/index.html#`
+Eluvio content fabric login and refresh
+see our docs at: https://host-76-74-28-227.contentfabric.io/as/docs/index.html#
 
-`we will discuss two methods:`
+we will discuss two methods:
 
-`login using a jwt, getting an access token`
-`get a new access token using a refresh token`
-`access tokens are more specifically called "client-side access tokens", or CSATs, to differentiate them from other types of tokens, eg, write tokens.`
+login using a jwt, getting an access token
+get a new access token using a refresh token
+access tokens are more specifically called "client-side access tokens", or CSATs, to differentiate them from other types of tokens, eg, write tokens.
 
 `1) Login using a JWT obtained via an OAuth flow`
 `the login openAPI doc is here:`
